@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Dear CARTOON 💖</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Great+Vibes&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Playfair Display', serif;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* Sunset to Starfield Background */
+        body.sunset {
+            background: linear-gradient(135deg, #ff9966, #ff5e62, #d4145a, #8e44ad, #2c3e50);
+            background-size: 400% 400%;
+            animation: sunsetToStar 20s ease infinite;
+        }
+
+        @keyframes sunsetToStar {
+            0% { background-position: 0% 50%; background: linear-gradient(135deg, #ff9966, #ff5e62); }
+            25% { background-position: 50% 50%; background: linear-gradient(135deg, #ff5e62, #d4145a); }
+            50% { background-position: 100% 50%; background: linear-gradient(135deg, #d4145a, #8e44ad); }
+            75% { background-position: 50% 50%; background: linear-gradient(135deg, #8e44ad, #2c3e50); }
+            100% { background-position: 0% 50%; background: linear-gradient(135deg, #2c3e50, #ff9966); }
+        }
+
+        /* Stars effect */
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle 1.5s infinite;
+            opacity: 0;
+        }
+
+        @keyframes twinkle {
+            0% { opacity: 0; transform: scale(0.5); }
+            50% { opacity: 1; transform: scale(1); }
+            100% { opacity: 0; transform: scale(0.5); }
+        }
+
+        /* Password Page */
+        #password-page {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(10px);
+        }
+
+        .password-container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            padding: 50px;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: 0 0 100px rgba(255, 105, 180, 0.6);
+            border: 2px solid rgba(255, 192, 203, 0.3);
+            animation: containerGlow 3s infinite;
+        }
+
+        @keyframes containerGlow {
+            0% { box-shadow: 0 0 50px rgba(255, 105, 180, 0.3); }
+            50% { box-shadow: 0 0 100px rgba(255, 105, 180, 0.7); }
+            100% { box-shadow: 0 0 50px rgba(255, 105, 180, 0.3); }
+        }
+
+        .password-container h2 {
+            color: white;
+            font-family: 'Great Vibes', cursive;
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        }
+
+        .password-container input {
+            padding: 18px 30px;
+            font-size: 1.3em;
+            border: none;
+            border-radius: 60px;
+            background: rgba(255, 255, 255, 0.15);
+            color: white;
+            text-align: center;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            outline: none;
+            transition: 0.3s;
+            margin-bottom: 20px;
+            width: 300px;
+            letter-spacing: 2px;
+        }
+
+        .password-container input:focus {
+            border-color: #ff69b4;
+            box-shadow: 0 0 30px rgba(255, 105, 180, 0.5);
+        }
+
+        .password-container button {
+            padding: 15px 50px;
+            font-size: 1.3em;
+            border: none;
+            border-radius: 60px;
+            background: linear-gradient(45deg, #ff69b4, #ff1493);
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .password-container button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 40px rgba(255, 105, 180, 0.8);
+        }
+
+        /* Main Content */
+        #main-content {
+            position: relative;
+            min-height: 100vh;
+            display: none;
+            z-index: 1;
+            padding: 20px;
+        }
+
+        /* Floating Love Notes */
+        .love-notes {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .note {
+            position: absolute;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.4em;
+            color: rgba(255, 255, 255, 0.9);
+            text-shadow: 0 0 20px #ff69b4;
+            animation: floatNote 18s linear infinite;
+            white-space: nowrap;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 5px 20px;
+            border-radius: 50px;
+            backdrop-filter: blur(5px);
+        }
+
+        @keyframes floatNote {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 3;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 50px;
+            padding: 50px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .header h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 5.5em;
+            color: white;
+            text-shadow: 0 0 30px #ff69b4;
+            margin-bottom: 20px;
+            animation: titlePulse 2.5s infinite;
+        }
+
+        @keyframes titlePulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1); }
+        }
+
+        .header h2 {
+            color: white;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5em;
+        }
+
+        /* Countdown Sections */
+        .countdown-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .countdown-container {
+            background: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(15px);
+            border-radius: 30px;
+            padding: 30px;
+            border: 1px solid rgba(255, 215, 215, 0.2);
+            box-shadow: 0 0 50px rgba(255, 105, 180, 0.2);
+        }
+
+        .special-date {
+            text-align: center;
+            color: white;
+            font-size: 1.3em;
+            margin-bottom: 25px;
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .special-date .highlight {
+            font-size: 2em;
+            color: #ffb6c1;
+            text-shadow: 0 0 20px #ff69b4;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 5px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .countdown-item {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px 15px;
+            border-radius: 20px;
+            min-width: 110px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            animation: itemFloat 3s ease-in-out infinite;
+        }
+
+        @keyframes itemFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .countdown-number {
+            font-size: 3.5em;
+            font-weight: bold;
+            color: #fff;
+            text-shadow: 0 0 30px #ff69b4;
+            line-height: 1;
+        }
+
+        .countdown-label {
+            color: white;
+            font-size: 1em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Message Section */
+        .message-section {
+            text-align: center;
+            margin: 60px 0;
+            padding: 40px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 60px;
+        }
+
+        .birthday-message {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.2em;
+            color: white;
+            margin: 20px 0;
+            min-height: 150px;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        }
+
+        .typing-cursor {
+            display: inline-block;
+            width: 4px;
+            height: 1.2em;
+            background: #ff69b4;
+            margin-left: 10px;
+            animation: blink 0.8s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        /* Birthday Cake Section */
+        .cake-section {
+            text-align: center;
+            margin: 70px 0;
+            padding: 40px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 60px;
+        }
+
+        .cake-title {
+            color: white;
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.5em;
+            margin-bottom: 40px;
+            text-shadow: 0 0 30px #ff69b4;
+        }
+
+        .cake-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 30px 0;
+            perspective: 1000px;
+        }
+
+        .cake {
+            position: relative;
+            width: 450px;
+            cursor: pointer;
+            transition: transform 0.3s;
+            animation: cakeFloat 3s ease-in-out infinite;
+            transform-style: preserve-3d;
+        }
+
+        .cake:hover {
+            transform: scale(1.05) rotateY(5deg);
+        }
+
+        @keyframes cakeFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Cake Plate */
+        .cake-plate {
+            width: 500px;
+            height: 30px;
+            background: linear-gradient(135deg, #c0c0c0, #e0e0e0);
+            border-radius: 50%;
+            margin: 0 auto;
+            position: relative;
+            top: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            border: 2px solid #f0f0f0;
+        }
+
+        /* Cake Layers */
+        .cake-bottom {
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(135deg, #8b4513, #a0522d);
+            border-radius: 30px 30px 15px 15px;
+            position: relative;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            border: 3px solid #f4a460;
+            overflow: hidden;
+        }
+
+        .cake-middle {
+            width: 85%;
+            height: 90px;
+            background: linear-gradient(135deg, #d2691e, #cd853f);
+            border-radius: 25px 25px 10px 10px;
+            margin: 0 auto;
+            position: relative;
+            top: -15px;
+            box-shadow: 0 10px 15px rgba(0,0,0,0.3);
+            border: 3px solid #f4a460;
+            overflow: hidden;
+        }
+
+        .cake-top {
+            width: 70%;
+            height: 80px;
+            background: linear-gradient(135deg, #f4a460, #deb887);
+            border-radius: 20px 20px 10px 10px;
+            margin: 0 auto;
+            position: relative;
+            top: -30px;
+            box-shadow: 0 8px 12px rgba(0,0,0,0.3);
+            border: 3px solid #ffdead;
+            overflow: hidden;
+        }
+
+        /* Icing */
+        .icing {
+            position: absolute;
+            width: 100%;
+            height: 15px;
+            background: linear-gradient(135deg, #fff0f5, #ffe4e1);
+            border-radius: 10px;
+            top: -5px;
+            left: 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 2;
+        }
+
+        .icing-drip {
+            position: absolute;
+            width: 20px;
+            height: 30px;
+            background: #ffe4e1;
+            border-radius: 0 0 10px 10px;
+            bottom: -20px;
+            left: 20%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .icing-drip:nth-child(2) { left: 50%; width: 25px; }
+        .icing-drip:nth-child(3) { left: 75%; width: 15px; }
+
+        /* Candles */
+        .candles {
+            position: absolute;
+            top: -60px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 15px;
+            z-index: 20;
+        }
+
+        .candle {
+            position: relative;
+            width: 25px;
+            height: 80px;
+            background: linear-gradient(135deg, #ff69b4, #ff1493, #ff69b4);
+            border-radius: 8px 8px 5px 5px;
+            box-shadow: 0 5px 15px rgba(255, 105, 180, 0.5);
+            animation: candleFlicker 0.5s ease-in-out infinite;
+            border: 1px solid #fff0f5;
+        }
+
+        @keyframes candleFlicker {
+            0%, 100% { transform: scaleY(1); }
+            50% { transform: scaleY(1.02); }
+        }
+
+        .candle::before {
+            content: '';
+            position: absolute;
+            top: -18px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 12px;
+            height: 25px;
+            background: linear-gradient(135deg, #ffd700, #ffa500, #ff4500);
+            border-radius: 50% 50% 20% 20%;
+            animation: flameFlicker 0.2s ease-in-out infinite;
+            filter: drop-shadow(0 0 10px #ff8c00);
+        }
+
+        @keyframes flameFlicker {
+            0%, 100% { transform: translateX(-50%) scale(1); }
+            25% { transform: translateX(-50%) scale(1.1) rotate(-2deg); }
+            75% { transform: translateX(-50%) scale(0.9) rotate(2deg); }
+        }
+
+        .candle::after {
+            content: '';
+            position: absolute;
+            top: -22px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 30px;
+            background: radial-gradient(circle, #ffff00, #ffd700, transparent);
+            border-radius: 50%;
+            filter: blur(4px);
+            animation: glowPulse 0.5s ease-in-out infinite;
+        }
+
+        @keyframes glowPulse {
+            0%, 100% { opacity: 0.6; transform: translateX(-50%) scale(1); }
+            50% { opacity: 1; transform: translateX(-50%) scale(1.4); }
+        }
+
+        /* HBD Text on Cake */
+        .cake-message {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #fff0f5;
+            font-family: 'Great Vibes', cursive;
+            font-size: 2em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5), 0 0 20px #ff69b4;
+            background: rgba(255,105,180,0.3);
+            padding: 5px 20px;
+            border-radius: 40px;
+            white-space: nowrap;
+            border: 2px solid rgba(255,255,255,0.3);
+            backdrop-filter: blur(2px);
+            z-index: 10;
+            animation: messageGlow 2s infinite;
+        }
+
+        @keyframes messageGlow {
+            0%, 100% { text-shadow: 2px 2px 4px rgba(0,0,0,0.5), 0 0 20px #ff69b4; }
+            50% { text-shadow: 2px 2px 4px rgba(0,0,0,0.5), 0 0 40px #ff1493, 0 0 60px #ff69b4; }
+        }
+
+        /* Sprinkles */
+        .sprinkles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        .sprinkle {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: #ff69b4;
+            border-radius: 50%;
+            animation: sprinkleFall 3s linear infinite;
+        }
+
+        .sprinkle:nth-child(2) { background: #ffd700; left: 30%; animation-delay: 0.5s; }
+        .sprinkle:nth-child(3) { background: #ff1493; left: 50%; animation-delay: 1s; }
+        .sprinkle:nth-child(4) { background: #00ff00; left: 70%; animation-delay: 1.5s; }
+        .sprinkle:nth-child(5) { background: #ffa500; left: 90%; animation-delay: 2s; }
+
+        @keyframes sprinkleFall {
+            0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100px) rotate(360deg); opacity: 0; }
+        }
+
+        /* Happy Birthday Message */
+        .hbd-message-large {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3em;
+            color: #ffd700;
+            text-shadow: 0 0 30px #ff69b4, 0 0 60px #ff1493;
+            margin-top: 40px;
+            animation: largeTextGlow 2s infinite;
+        }
+
+        @keyframes largeTextGlow {
+            0%, 100% { text-shadow: 0 0 30px #ff69b4, 0 0 60px #ff1493; }
+            50% { text-shadow: 0 0 50px #ff1493, 0 0 90px #ff69b4, 0 0 120px #ff8c00; }
+        }
+
+        /* Cake Click Hint */
+        .cake-hint {
+            color: rgba(255,255,255,0.8);
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.3em;
+            margin-top: 20px;
+            animation: hintPulse 2s infinite;
+        }
+
+        @keyframes hintPulse {
+            0%, 100% { opacity: 0.7; }
+            50% { opacity: 1; }
+        }
+
+        /* Sparkle Trail */
+        .sparkle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            font-size: 1.2em;
+            animation: sparkleFade 1.2s forwards;
+        }
+
+        @keyframes sparkleFade {
+            0% { opacity: 1; transform: scale(0.5); }
+            100% { opacity: 0; transform: scale(1.5) rotate(360deg); }
+        }
+
+        /* Love Letter */
+        .love-letter {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            border-radius: 40px;
+            padding: 40px;
+            margin: 30px 0;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            cursor: pointer;
+            transition: 0.6s;
+            max-height: 120px;
+            overflow: hidden;
+        }
+
+        .love-letter.open {
+            max-height: 2000px;
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .letter-preview {
+            text-align: center;
+            color: white;
+            font-size: 2em;
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .letter-content {
+            color: white;
+            margin-top: 40px;
+            line-height: 2;
+            font-size: 1.3em;
+            opacity: 0;
+            transition: opacity 0.6s 0.2s;
+        }
+
+        .love-letter.open .letter-content {
+            opacity: 1;
+        }
+
+        .letter-content p {
+            margin-bottom: 25px;
+        }
+
+        .letter-signature {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.5em;
+            margin-top: 50px;
+            text-align: right;
+            color: #ffb6c1;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 { font-size: 3em; }
+            .countdown-wrapper { grid-template-columns: 1fr; }
+            .countdown-item { min-width: 70px; padding: 15px; }
+            .countdown-number { font-size: 2.2em; }
+            .container { padding: 20px; }
+            .birthday-message { font-size: 2.2em; }
+            .cake { width: 300px; }
+            .cake-bottom { height: 70px; }
+            .cake-middle { height: 60px; }
+            .cake-top { height: 50px; }
+            .candle { width: 18px; height: 60px; }
+            .cake-plate { width: 350px; }
+            .cake-message { font-size: 1.5em; }
+            .hbd-message-large { font-size: 2.2em; }
+        }
+    </style>
+</head>
+<body class="sunset">
+    <!-- Stars Background -->
+    <div class="stars" id="stars"></div>
+
+    <!-- Password Page -->
+    <div id="password-page">
+        <div class="password-container">
+            <h2>My Dear CARTOON</h2>
+            <input type="password" id="password-input" placeholder="✨ Enter password ✨" autocomplete="off">
+            <br>
+            <button onclick="checkPassword()">Open My Heart 💝</button>
+            <p style="color: rgba(255,255,255,0.5); margin-top: 25px;">💕 Hint: Your special name 💕</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content">
+        <!-- Floating Love Notes -->
+        <div class="love-notes" id="loveNotes"></div>
+
+        <!-- Main Container -->
+        <div class="container">
+            <!-- Header -->
+            <div class="header">
+                <h1>My Dear CARTOON</h1>
+                <h2>✨ WASU, You Are My Forever ✨</h2>
+            </div>
+
+            <!-- Countdown Wrapper -->
+            <div class="countdown-wrapper">
+                <!-- Special Date Counter -->
+                <div class="countdown-container">
+                    <div class="special-date">
+                        <p>Since the moment our souls touched</p>
+                        <div class="highlight">August 30, 2021 • 02:08 AM</div>
+                    </div>
+                    <div class="countdown" id="sinceCountdown"></div>
+                </div>
+
+                <!-- Birthday Countdown -->
+                <div class="countdown-container">
+                    <div class="special-date">
+                        <p>The universe is preparing for you</p>
+                        <div class="highlight">March 7th, 2026</div>
+                    </div>
+                    <div class="countdown" id="birthdayCountdown"></div>
+                </div>
+            </div>
+
+            <!-- Birthday Message -->
+            <div class="message-section">
+                <div class="birthday-message" id="birthdayMessage"></div>
+            </div>
+
+            <!-- Birthday Cake Section -->
+            <div class="cake-section">
+                <h2 class="cake-title">🎂 A Special Cake For You 🎂</h2>
+                <div class="cake-container">
+                    <div class="cake" onclick="celebrateBirthday()">
+                        <!-- Cake Plate -->
+                        <div class="cake-plate"></div>
+                        
+                        <!-- Cake Layers -->
+                        <div class="cake-bottom">
+                            <div class="icing"></div>
+                            <div class="icing-drip"></div>
+                            <div class="icing-drip"></div>
+                            <div class="icing-drip"></div>
+                        </div>
+                        
+                        <div class="cake-middle">
+                            <div class="icing"></div>
+                            <div class="icing-drip"></div>
+                            <div class="icing-drip"></div>
+                        </div>
+                        
+                        <div class="cake-top">
+                            <div class="icing"></div>
+                            
+                            <!-- Candles -->
+                            <div class="candles">
+                                <div class="candle"></div>
+                                <div class="candle"></div>
+                                <div class="candle"></div>
+                                <div class="candle"></div>
+                                <div class="candle"></div>
+                            </div>
+                            
+                            <!-- HBD Message on Cake -->
+                            <div class="cake-message">
+                                HBD CARTOON 💕
+                            </div>
+                            
+                            <!-- Sprinkles -->
+                            <div class="sprinkles">
+                                <div class="sprinkle"></div>
+                                <div class="sprinkle"></div>
+                                <div class="sprinkle"></div>
+                                <div class="sprinkle"></div>
+                                <div class="sprinkle"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Large Happy Birthday Message -->
+                <div class="hbd-message-large" id="hbdLargeMessage">
+                    Advance Happy Birthday WASU! 🎉
+                </div>
+                
+                <!-- Cake Click Hint -->
+                <div class="cake-hint">
+                    ✨ Click on the cake to make a wish! ✨
+                </div>
+            </div>
+
+            <!-- Love Letter -->
+            <div class="letter-section">
+                <h2 style="color: white; text-align: center; font-family: 'Great Vibes', cursive; font-size: 3.5em; margin-bottom: 20px;">Words From My Soul 💌</h2>
+                <div class="love-letter" id="loveLetter" onclick="toggleLetter()">
+                    <div class="letter-preview">💕 Click to read my heart 💕</div>
+                    <div class="letter-content">
+                        <p>My Dear CARTOON (WASU),</p>
+                        
+                        <p>As I sit here, watching the stars paint the night sky, I find myself lost in the memory of that magical Monday—August 30th, 2021, at 02:08 AM. The moment when time stood still, and the universe whispered to me that I had found someone extraordinary.</p>
+                        
+                        <p>You are the poetry I never knew I could write, the melody that plays softly in my heart, and the light that guides me through every darkness. Your laughter echoes in my mind like the sweetest symphony, and your smile outshines every star in this vast universe.</p>
+                        
+                        <p>As March 7th, 2026 approaches, my heart races with the anticipation of celebrating you. You've painted my world in colors I never knew existed and filled my days with magic I never thought possible.</p>
+                        
+                        <p>So here's to you, my dear CARTOON, my precious WASU. May your birthday be as beautiful as your soul, as radiant as your spirit, and as endless as my love for you. Just like this cake with glowing candles, your presence lights up my life.</p>
+                        
+                        <p>Advance Happy Birthday, my dear. You are, and always will be, my greatest treasure.</p>
+                        
+                        <div class="letter-signature">
+                            Eternally Yours
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Password Protection
+        function checkPassword() {
+            var password = document.getElementById('password-input').value;
+            if (password.toUpperCase() === 'CARTOON') {
+                document.getElementById('password-page').style.display = 'none';
+                document.getElementById('main-content').style.display = 'block';
+                startAllAnimations();
+                for (var i = 0; i < 50; i++) {
+                    setTimeout(createHeartBurst, i * 30);
+                }
+            } else {
+                alert('💕 Try again with the special name 💕');
+            }
+        }
+
+        // Heart Burst Effect
+        function createHeartBurst() {
+            var heart = document.createElement('div');
+            var hearts = ['❤️', '💖', '💗', '💓', '💕', '💝', '💘', '💞'];
+            heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+            heart.style.position = 'fixed';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.top = Math.random() * 100 + '%';
+            heart.style.fontSize = (20 + Math.random() * 40) + 'px';
+            heart.style.zIndex = '1001';
+            heart.style.animation = 'floatNote 1.5s forwards';
+            heart.style.pointerEvents = 'none';
+            document.body.appendChild(heart);
+            
+            setTimeout(function() {
+                heart.remove();
+            }, 1500);
+        }
+
+        // Sparkle Trail
+        document.addEventListener('mousemove', function(e) {
+            if (document.getElementById('main-content') && 
+                document.getElementById('main-content').style.display === 'block') {
+                var sparkle = document.createElement('div');
+                sparkle.className = 'sparkle';
+                var sparkles = ['✨', '💫', '⭐', '🌟', '💖'];
+                sparkle.innerHTML = sparkles[Math.floor(Math.random() * sparkles.length)];
+                sparkle.style.left = (e.pageX - 10) + 'px';
+                sparkle.style.top = (e.pageY - 10) + 'px';
+                document.body.appendChild(sparkle);
+                
+                setTimeout(function() {
+                    sparkle.remove();
+                }, 1200);
+            }
+        });
+
+        // Floating Love Notes
+        var loveNotes = [
+            '💕 My Dear CARTOON',
+            '💖 You are my everything',
+            '💗 WASU, my heart sings',
+            '💓 August 30th magic',
+            '💞 02:08 AM forever',
+            '🎂 Happy Birthday WASU',
+            '💝 My heart knows only you',
+            '💘 Love you endlessly',
+            '✨ You light up my world',
+            '🎉 HBD CARTOON!'
+        ];
+
+        function createFloatingNote() {
+            if (!document.getElementById('loveNotes')) return;
+            
+            var note = document.createElement('div');
+            note.className = 'note';
+            note.innerHTML = loveNotes[Math.floor(Math.random() * loveNotes.length)];
+            note.style.left = Math.random() * 100 + '%';
+            note.style.animationDuration = (12 + Math.random() * 12) + 's';
+            note.style.fontSize = (1 + Math.random() * 0.8) + 'em';
+            document.getElementById('loveNotes').appendChild(note);
+            
+            setTimeout(function() {
+                if (note.parentNode) {
+                    note.remove();
+                }
+            }, 15000);
+        }
+
+        // Typing Animation
+        var messages = [
+            "My Dear CARTOON, you are my sunshine 🌞",
+            "WASU, you make my world beautiful 💖",
+            "Advance Happy Birthday, my dear! 🎂",
+            "March 7th, 2026 is your day! 🎉",
+            "You deserve all the happiness 💕",
+            "My heart beats only for you 💓",
+            "You're the sweetest part of my life 🎂"
+        ];
+
+        var messageIndex = 0;
+        var charIndex = 0;
+        
+        function typeMessage() {
+            var messageElement = document.getElementById('birthdayMessage');
+            if (!messageElement) return;
+            
+            if (messageIndex < messages.length) {
+                if (charIndex < messages[messageIndex].length) {
+                    messageElement.innerHTML = messages[messageIndex].substring(0, charIndex + 1) + '<span class="typing-cursor"></span>';
+                    charIndex++;
+                    setTimeout(typeMessage, 100);
+                } else {
+                    setTimeout(function() {
+                        messageElement.innerHTML = messages[messageIndex] + '<span class="typing-cursor"></span>';
+                        setTimeout(function() {
+                            charIndex = 0;
+                            messageIndex = (messageIndex + 1) % messages.length;
+                            typeMessage();
+                        }, 2000);
+                    }, 500);
+                }
+            }
+        }
+
+        // Update Countdowns
+        function updateCountdowns() {
+            var birthday = new Date('March 7, 2026 00:00:00').getTime();
+            var specialDate = new Date('August 30, 2021 02:08:00').getTime();
+            var now = new Date().getTime();
+
+            // Birthday countdown
+            var birthdayDistance = birthday - now;
+            if (birthdayDistance > 0) {
+                var days = Math.floor(birthdayDistance / (1000 * 60 * 60 * 24));
+                var hours = Math.floor((birthdayDistance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                var minutes = Math.floor((birthdayDistance % (1000 * 60 * 60)) / (1000 * 60));
+                var seconds = Math.floor((birthdayDistance % (1000 * 60)) / 1000);
+
+                document.getElementById('birthdayCountdown').innerHTML = `
+                    <div class="countdown-item"><div class="countdown-number">${days}</div><div class="countdown-label">Days</div></div>
+                    <div class="countdown-item"><div class="countdown-number">${hours}</div><div class="countdown-label">Hours</div></div>
+                    <div class="countdown-item"><div class="countdown-number">${minutes}</div><div class="countdown-label">Minutes</div></div>
+                    <div class="countdown-item"><div class="countdown-number">${seconds}</div><div class="countdown-label">Seconds</div></div>
+                `;
+            }
+
+            // Since special date counter
+            var timeSince = now - specialDate;
+            var years = Math.floor(timeSince / (1000 * 60 * 60 * 24 * 365));
+            var days = Math.floor((timeSince % (1000 * 60 * 60 * 24 * 365)) / (1000 * 60 * 60 * 24));
+            var hours = Math.floor((timeSince % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            var minutes = Math.floor((timeSince % (1000 * 60 * 60)) / (1000 * 60));
+
+            document.getElementById('sinceCountdown').innerHTML = `
+                <div class="countdown-item"><div class="countdown-number">${years}</div><div class="countdown-label">Years</div></div>
+                <div class="countdown-item"><div class="countdown-number">${days}</div><div class="countdown-label">Days</div></div>
+                <div class="countdown-item"><div class="countdown-number">${hours}</div><div class="countdown-label">Hours</div></div>
+                <div class="countdown-item"><div class="countdown-number">${minutes}</div><div class="countdown-label">Minutes</div></div>
+            `;
+        }
+
+        // Birthday Cake Celebration Function
+        function celebrateBirthday() {
+            var candles = document.querySelectorAll('.candle');
+            var hbdMessage = document.getElementById('hbdLargeMessage');
+            
+            // Animate candles blowing out one by one
+            candles.forEach(function(candle, index) {
+                setTimeout(function() {
+                    // Remove flame
+                    candle.style.animation = 'none';
+                    candle.style.opacity = '0.7';
+                    
+                    // Create smoke effect
+                    var smoke = document.createElement('div');
+                    smoke.innerHTML = '💨';
+                    smoke.style.position = 'absolute';
+                    smoke.style.top = '-40px';
+                    smoke.style.left = '50%';
+                    smoke.style.transform = 'translateX(-50%)';
+                    smoke.style.fontSize = '25px';
+                    smoke.style.animation = 'floatNote 1s forwards';
+                    smoke.style.zIndex = '30';
+                    candle.appendChild(smoke);
+                    
+                    // Remove smoke after animation
+                    setTimeout(function() {
+                        if (smoke.parentNode) {
+                            smoke.remove();
+                        }
+                    }, 1000);
+                }, index * 200);
+            });
+            
+            // After all candles are blown, show celebration
+            setTimeout(function() {
+                hbdMessage.innerHTML = '✨ Happy Birthday My Dear CARTOON! Your wish is my command! ✨';
+                
+                // Create massive heart burst
+                for (var i = 0; i < 100; i++) {
+                    setTimeout(createHeartBurst, i * 20);
+                }
+                
+                // Change cake message
+                var cakeMessage = document.querySelector('.cake-message');
+                if (cakeMessage) {
+                    cakeMessage.innerHTML = '🎉 WE LOVE YOU! 🎉';
+                    cakeMessage.style.fontSize = '1.8em';
+                }
+                
+                // Show special message
+                alert('💕 Your wish has been granted, my dear WASU! 💕');
+                
+            }, candles.length * 200 + 500);
+        }
+
+        // Toggle Love Letter
+        function toggleLetter() {
+            var letter = document.getElementById('loveLetter');
+            if (letter) {
+                letter.classList.toggle('open');
+            }
+        }
+
+        // Generate Stars
+        function generateStars() {
+            var starsContainer = document.getElementById('stars');
+            if (!starsContainer) return;
+            
+            for (var i = 0; i < 100; i++) {
+                var star = document.createElement('div');
+                star.className = 'star';
+                star.style.left = Math.random() * 100 + '%';
+                star.style.top = Math.random() * 100 + '%';
+                star.style.width = (1 + Math.random() * 3) + 'px';
+                star.style.height = star.style.width;
+                star.style.animationDelay = Math.random() * 2 + 's';
+                starsContainer.appendChild(star);
+            }
+        }
+
+        // Start all animations
+        function startAllAnimations() {
+            // Floating notes every 2 seconds
+            setInterval(createFloatingNote, 2000);
+            
+            // Update countdown every second
+            setInterval(updateCountdowns, 1000);
+            
+            // Start typing animation
+            setTimeout(typeMessage, 500);
+        }
+
+        // Initialize on page load
+        window.onload = function() {
+            generateStars();
+            updateCountdowns();
+        };
+    </script>
+</body>
+</html>
